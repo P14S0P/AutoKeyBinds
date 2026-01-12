@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="autokeybinds"
+version="1.0.0"
+displayName="AutoKeyBinds"
+authors="Piasop"
+description='''
+Automatically assigns unique keybinds on startup.
+Prevents forbidden key combinations.
+Preserves player-modified keybinds permanently.
+'''
+
+[[dependencies.autokeybinds]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.autokeybinds]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="CLIENT"
